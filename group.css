@@ -90,6 +90,7 @@ footer{
     width: 100%;
     justify-content: end;
     flex-direction: column;
+    font-size: 19px;
 }
 .prog{
     font-size: 10px;
